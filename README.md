@@ -1,6 +1,7 @@
 # 공공주거 길잡이 (public-housing-guide)
 
 청년이 공공임대주택 공고를 찾고, 이해하고, 신청 일정을 놓치지 않도록 돕는 서비스의 시연용 프로토타입입니다.
+
 시연 영상 주소: https://drive.google.com/file/d/1pjHnt3MLE50XYu8FXN1a3vkoSSih-NiI/view
 
 ## 서비스 소개
